@@ -1,0 +1,16 @@
+name: reusablefile
+on:
+ workflow_call:
+jobs:
+  a:
+    name: aaaaa
+    runs-on: self-hosted
+    steps:
+      - name: aww
+        run: echo "awa"
+  b:
+    name: bbbbb
+    runs-on: self-hosted
+    steps:
+      - name: bww
+        run: echo "bwb"
