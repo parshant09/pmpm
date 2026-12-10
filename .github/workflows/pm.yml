@@ -4,14 +4,13 @@ on:
 jobs:
   pm1:
     name: pm1haiye
-    runs-on: self_hosted
+    runs-on: self-hosted
     steps:
       - name: pehla step
         run: echo "pehla step h ye dost"
-      - name: dusra 
   pm2:
     name: pm2haiye
-    runs-on: self_hosted
+    runs-on: self-hosted
     needs: pm1
     steps:
       - name: dusrejobkapehla
