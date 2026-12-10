@@ -18,7 +18,6 @@ jobs:
   resue:
     name: resueerfg
     runs-on: self-hosted
-    steps:
-      - name: iguvjbknjlm
-        uses: ./.github/workflows/test.yml
+    needs: pm1
+    uses: ./.github/workflows/test.yml
         
