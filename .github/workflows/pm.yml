@@ -20,5 +20,5 @@ jobs:
     runs-on: self-hosted
     steps:
       - name: iguvjbknjlm
-        uses: .github/workflows/test.yml
+        uses: ./.github/workflows/pm.yml
         
