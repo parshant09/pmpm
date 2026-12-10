@@ -15,4 +15,10 @@ jobs:
     steps:
       - name: dusrejobkapehla
         run: echo "dusrijobkapehlastephaiye"
-    
+  resue:
+    name: resueerfg
+    runs-on: self-hosted
+    steps:
+      - name: iguvjbknjlm
+        uses: .github/workflows/test.yml
+        
