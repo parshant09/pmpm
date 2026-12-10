@@ -1,6 +1,5 @@
-name: first project pipeline
-
+- name: first project pipeline
 on:
-  push:
-  runs_on: self-hosted
+  push
+runs_on: self-hosted
 
