@@ -1,5 +1,19 @@
-- name: first project pipeline
+name: first project pipeline
 on:
-  push
-runs_on: self-hosted
-
+  push:
+jobs:
+  pm1:
+    name: pm1haiye
+    runs_on: self_hosted
+    steps:
+      - name: pehla step
+        run: echo "pehla step h ye dost"
+      - name: dusra 
+  pm2:
+    name: pm2haiye
+    runs_on: self_hosted
+    needs: pm1
+    steps:
+      - name: dusrejobkapehla
+        run: echo "dusrijobkapehlastephaiye"
+    
