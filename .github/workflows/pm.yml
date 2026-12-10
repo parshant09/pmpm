@@ -1,0 +1,6 @@
+name: first project pipeline
+
+on:
+  push:
+  runs_on: self-hosted
+
